@@ -30,4 +30,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-public/models/
+public/models/mclaren/
+public/models/Track/
+*.gltf
+*.bin
